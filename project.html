@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+</head>
+<style>
+    .name{
+        background-color:darkorange;
+        color: white;
+        text-align: center;
+        }
+    *{
+        margin: 0;
+        padding: 0;
+      
+    }
+     .sticky-nav {
+            position: sticky;   
+            top: 0;             
+            background-color: #1abc9c;
+            z-index: 1000;      
+            padding: 15px 0;
+        }
+
+        
+        .sticky-nav ul {
+            list-style: none;        
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .sticky-nav a {
+            color: white;
+            text-decoration: none;      
+            font-size: 1.1rem;
+            padding: 8px 12px;
+            border-radius: 4px; 
+        }
+
+        
+        .sticky-nav a:hover {
+            background-color:darkcyan;
+        }
+
+        .content-section {
+            min-height: 50vh;   
+            display: flex;
+            flex-direction: column;
+            padding: 40px;
+    ;
+        }
+
+        .content-section h2{
+            margin-left: 3px;
+
+        }
+        #section5{
+            height: 100;
+            background-color: black;
+            color: white;
+        }
+        #section1{
+            background-color: darkgoldenrod ;
+            height: 200;
+        }
+        #section1 h2{
+            color: white;
+        }
+        .one{
+            display: flex;
+            justify-content:space-between;
+            flex-wrap: wrap;
+        
+        }
+        .one1{
+            border: 1px solid black;
+            border-radius: 12px;
+            background-color: aliceblue;
+            color: black;
+            width: 200px;
+        
+
+        }
+        .one1 img{
+            border-radius: 12px 12px 0 0;
+        }
+
+        .one2{
+            border: 1px solid black;
+            border-radius: 12px;
+            background-color: aliceblue;
+            color: black;
+            width: 200px;
+        }
+
+        .one2 img{
+            border-radius: 12px 12px 0 0;
+        }
+        .one3{
+            border: 1px solid black;
+            border-radius: 12px;
+            background-color: aliceblue;
+            color: black;
+            width: 200px;
+        }
+
+        .one3 img{
+            border-radius: 12px 12px 0 0;
+        }
+        .one3{
+            border: 1px solid black;
+            border-radius: 12px;
+            background-color: aliceblue;
+            color: black;
+            width: 200px;
+        }
+
+        .one3 img{
+            border-radius: 12px 12px 0 0;
+        }
+        .one4{
+            border: 1px solid black;
+            border-radius: 12px;
+            background-color: aliceblue;
+            color: black;
+            width: 200px;
+        }
+
+        .one4 img{
+            border-radius: 12px 12px 0 0;
+        }
+        .one h3{
+            padding: 2px;
+            margin-left: 2px;
+        }
+        .one p{
+            padding: 2px;
+            margin-left: 2px;
+        }
+
+        #section2{
+            background-color: blueviolet;
+            
+           
+        }
+        #section2 h2{
+            color: white;
+        }
+        .two{ 
+          
+            display: flex;
+            justify-content: space-between;
+            
+        
+        }
+        .two1{
+             border: 1px solid black;
+            border-radius: 12px;
+            background-color: aliceblue;
+            color: black;
+            width: 200px;
+        }
+        .two1 img{
+            border-radius: 12px 12px 0 0;
+        }
+        .two1 h3{
+            margin-left: 2px;
+            padding-left: 2px;
+        }
+        .two1 p{
+            margin-left: 2px;
+            padding: 2px;
+        }
+        .two1 a{
+            margin-left: 2px;
+            padding: 2px;
+        }
+        .two2{
+             border: 1px solid black;
+            border-radius: 12px;
+            background-color: aliceblue;
+            color: black;
+            width: 200px; 
+        }
+        .two2 img{
+            border-radius: 12px 12px 0 0;
+        }
+        .two2 h3{
+            margin-left: 2px;
+            padding: 2px;
+        }
+        .two2 p{
+            margin-left: 2px;
+            padding: 2px;
+        }
+        .two3{
+             border: 1px solid black;
+            border-radius: 12px;
+            background-color: aliceblue;
+            color: black;
+            width: 200px; 
+        }
+         .two3 img{
+            border-radius: 12px 12px 0 0;
+        }
+        .two3 h3{
+            margin-left: 2px;
+            padding: 2px;
+        }   
+        .two3 p{
+            margin-left: 2px;
+            padding: 2px;
+        }
+        .two4{
+              border: 1px solid black;
+            border-radius: 12px;
+            background-color: aliceblue;
+            color: black;
+            width: 200px; 
+        }
+        .two4 img{
+            border-radius: 12px 12px 0 0;
+        }
+        .two4 h3{
+            margin-left: 2px;
+            padding: 2px;
+        }   
+        .two4 p{
+            margin-left: 2px;
+            padding: 2px;
+        }
+        #section3{
+            background-color: rgb(12, 34, 74);
+            
+        }
+        #section3{
+            color: white;
+        }
+        .tree1{
+            border: 1px solid black;
+            display: flex;
+            background-color: white;
+            height: 200px;
+            border-radius: 12px ;
+
+        }
+       .tree12 img{
+           border-radius: 12px 0 0 12px;
+       }
+        
+        .tree13{
+            padding: 2px;
+            margin-left: 2px;
+            color: black;
+        }
+        .tree2{
+            border: 1px solid black;
+            display: flex;
+            background-color: white;
+            height: 200px;
+            border-radius: 12px;
+ 
+        }
+        .tree133{
+           width: 1400px;
+           color: black;
+           padding: 2px;
+           margin-left: 2px;
+        }
+        .tree122 img{
+            border-radius:0 12px 12px 0;
+
+        }
+        #section4{
+            background-color: indigo;
+        }
+        #section4 h2{
+            color: white;
+
+        }
+        
+        .ALL4{
+            display: flex ;
+            justify-content:first baseline
+        }
+        
+        .four{
+              border: 1px solid black;
+            display: flex;
+            background-color: white;
+            height: 100px;
+            width: 300px;
+            border-radius: 12px;
+            margin-left: 4px;
+            padding: 4px;
+
+ 
+        }
+        .four1 img{
+            border-radius: 12px;
+        }
+        .four2{
+            padding: 2px;
+            margin: 2px;
+
+        }
+        .four2 button{
+            background-color: goldenrod;
+            color: white;
+            border-radius: 12px;
+            margin: 2px;
+            padding: 2px;
+            
+        }
+        .last{
+            background-color: black;
+            color: white;
+            text-align: center;
+            width: 100%;
+            height: 200px;
+        }
+      
+                
+
+    
+    
+
+</style>
+<body>
+    <h1> </h1>
+    <h1 class="name">Portfolio</h1>
+  <nav class="sticky-nav">
+        <ul>
+            <li><a href="#section5">about me</a></li>
+            <li><a href="#section1">skill</a></li>
+            <li><a href="#section2">hobby</a></li>
+            <li><a href="#section3">game </a></li>
+            <li><a href="#section4">Contact</a></li>
+        </ul>
+    </nav>
+    <section id="section5" class="content-section">
+      <h2>About Me</h2>
+      <br>
+      <div class="five">
+        <h3>Hello everyone.My name is Lim Yee Min. I am 18 years old, and I'm from Malaysia.</h3>
+        <br>
+        <h3> I have just started studying Software Development, and I'm excited to learn programming and improve my technical skills. </h3>
+        <br>
+        <h3>I enjoy learning new things and solving problems, so I hope to gain a lot of knowledge and experience during my time at college.</h3>
+        <br>
+        <h3>  I'm looking forward to making new friends, working on projects together, and learning from all of you.</h3>
+        <br>
+        <h3>Thank you!</h3>
+      </div>
+
+    </section>
+    
+    <section id="section1" class="content-section">
+        <h2>MY SKILL</h2>
+        <br>
+       <div class="one">
+           <div class="one1">
+                 <img src="https://miro.medium.com/0*7VyEZgzwUhQMeBqb"alt='' width="200px">
+                  <h3>HTML&CSS</h3>
+                  <p> Proficient in HTML and CSS.</p>
+           </div>      
+
+           <div class="one2">
+               <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHAVYL4FyoQZJ7bakueEh62XI8R87SaztWsu7Ag387OA&s=10" alt=""width="200px">
+                <h3>Psychology</h3>
+                <p>
+                    Completed two years of independent study in psychology, demonstrating strong self-learning ability and a solid foundation in psychological principles.   
+                </p>
+           </div>    
+
+           <div class="one3">
+             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1hdG9z2Heikps8cnEgjgnNBrJB0C7sUPXpGw3SCH_aQ&s=10" alt=""width="200px">
+              <h3>Cooking</h3>
+              <p>
+                Possess two years of cooking experience, with the ability to prepare meals efficiently while maintaining high standards of food safety, cleanliness, and kitchen hygiene.
+             </p>
+          </div>
+          
+            <div class="one4">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1H0LMXvxc_gBsOoqA2zSEGf4aUxM1sljiM6QPIkFhIA&s=10" alt=""width="200px">
+              <h3>Drive</h3>
+              <p>Two years of practical driving experience with a strong commitment to traffic regulations, safe driving practices, a smooth driving style, and a high level of responsibility.
+              </p>
+           </div>
+
+       </div>
+    </section>
+     <section id="section3" class="content-section">
+        <h2> favorite  game</h2>
+        <br>
+        <div class="tree1">
+
+            <div class="tree12">
+            <img src="minecraft.webp " alt: width="200px" height="200px">
+            </div>
+
+            <div class="tree13">
+            <h3>Minecraft</h3>
+            <p>It encourages creativity, problem-solving, and teamwork. I like building houses, exploring new places, and designing automatic farms and other useful structures in the game.</p>    
+            </div>
+ 
+       </div>
+       <br>
+          <div class="tree2">
+            <div class="tree133">
+            <h3>Honor Of Kings</h3>
+            <p>It can relax and keepdown the strees</p>
+            </div>
+
+            <div class="tree122">
+            <img src="hok.jpg " alt: width="200px" height="200px">
+           </div>
+ 
+ 
+       </div>
+        
+    </section>
+     
+    <section id="section2" class="content-section">
+        <h2>MY HOBBI</h2>
+        <br>
+            <div class="two">
+
+                <div class="two1">
+                    <img src="muzic.jpg" alt: width="200px" height="200px">
+                    <h3>listen music</h3>
+                    <p> more listen soft music and instrumental music</p>
+                    <p>click the button together listen music </p>
+                    <a href=" https://open.spotify.com/playlist/66J5aOiOM68Hz3LnecV9JZ?si=e6SsihnGRAm98QvdReVxrg  " target="_blank">click me</a>
+
+                </div>
+                 
+                <div class="two2">
+                    <img src="badminton.jpg.webp"alt: width="200px" height="200px">
+                    <h3>Badminton</h3> 
+                     <p>I enjoy playing it because it keeps me active and healthy.</p>
+                     <p>I usually play with my friends during my free time. </p>
+                </div>
+
+                <div class="two3">
+                    <img src="novel.jpg "alt: width="200px" height="200px">
+                    <h3>Reading Novels</h3>
+                    <p>it helps me relax and improve my imagination. I like reading different kinds of stories, especially fantasy and adventure novels.</p>
+
+                </div>
+                <div class="two4">
+                    <img src="drawing.jpg" alt: width="200px" height="200px">
+                <h3>Drawing</h3>
+                <p>I enjoy drawing because it allows me to express my creativity and imagination. Whenever I have free time, I like to sketch different things, such as people, animals, or scenery.</p>
+
+
+            </div>
+    </section>
+    
+   
+    
+ <section id="section4" class="content-section">
+   <h2>Contact</h2>
+   <br><br>
+   <div class="ALL4">
+
+      <div class="four">
+
+        <div class="four1">
+         <img src="ig.jpg"  width="100px" height="100px">
+
+        </div>
+
+        <div class="four2">
+         <h3>Instagram</h3>
+         <p>wanted join Minecraft can add me Instagram</p>
+         <a href="https://www.instagram.com/kmahlim/"><button>My Ig link</button>
+        </a>
+        </div>
+
+     </div>
+                 
+       <div class="four">
+    
+           <div class="four1">
+             <img src="fb.png"  width="100px" height="100px">
+           </div>
+
+       <div class="four2">
+         <h3>Facebook</h3>
+         <p>wanted join HOk can add me Facebook</p>
+        <a href="https://www.facebook.com/share/1HeR4C3aRU/" ><button>My Facebook link</button></a>
+       </div>
+     </div>
+    
+      <div class="four">
+
+          <div class="four1">
+             <img src="email.png"  width="100px" height="100px">
+          </div>
+
+          <div class="four2">
+             <h3>Email</h3>
+             <p>wanted find me content my Email</p>
+             <p>kkmah5572@gamil.com</p>
+         </div>   
+
+     </div>  
+    </div>        
+ </section>
+ <div class="last">
+   <h2>@yeeminlim</h2> 
+ </div>
+     
+</div>
+</body>
+</html>
